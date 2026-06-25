@@ -1,0 +1,12 @@
+#
+# name of the camera
+#
+Basler dart daA1920-30um
+#
+# pixel size: horiz, vertical (in 1e-6 meters)
+#
+2.2, 2.2
+#
+# capabilities: fps, horiz res, vertical res
+#
+30, 1920, 1080

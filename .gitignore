@@ -1,0 +1,45 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build folders
+x64/
+x86/
+Debug/
+Release/
+bin/
+obj/
+[Bb]uild/
+
+# Visual Studio generated files
+*.VC.db
+*.VC.VC.opendb
+*.ipch
+*.iobj
+*.ipdb
+*.pdb
+*.ilk
+*.log
+*.tlog
+*.lastbuildstate
+
+# CMake, if used later
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# OpenCV / temporary output files
+*.avi
+*.mp4
+*.tmp
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# OneDrive temporary files
+*.tmp
+~$*
